@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Adaptive icon background: sky, hills and the line. Original artwork. -->
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE6EE"/><stop offset="0.75" stop-color="#F6EAD7"/></linearGradient></defs>
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <path d="M 0 640 Q 200 520 420 600 T 1024 560 L 1024 1024 L 0 1024 Z" fill="#9AC9B1"/>
+  <rect x="0" y="780" width="1024" height="244" fill="#C8B48F"/>
+  <g fill="#7A5438"><rect x="40" y="800" width="60" height="26"/><rect x="190" y="800" width="60" height="26"/><rect x="340" y="800" width="60" height="26"/><rect x="490" y="800" width="60" height="26"/><rect x="640" y="800" width="60" height="26"/><rect x="790" y="800" width="60" height="26"/><rect x="940" y="800" width="60" height="26"/></g>
+  <rect x="0" y="790" width="1024" height="12" fill="#3B5166"/>
+</svg>

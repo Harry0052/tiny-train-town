@@ -1,0 +1,10 @@
+{
+ "_comment": "All balance numbers. Times in seconds.",
+ "start_coins": 20,
+ "start_hold": {"water": 0, "coal": 2, "wheat": 0, "bread": 0},
+ "journey_seconds": 20,
+ "coal_per_journey": 1,
+ "first_wheat_seconds": 3,
+ "away_cap_hours": 3,
+ "away_notice": 60
+}

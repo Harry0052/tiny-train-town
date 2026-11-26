@@ -1,0 +1,95 @@
+{
+ "_comment": "One line with three stations. Each station's supply shed refills over time and gives what fits in the hold for free - a train can always get going again. A contract is delivered in as many visits as you like; completing it pays once and opens the next station.",
+ "stations": [
+  {
+   "id": "meadow",
+   "name": "Meadow Halt",
+   "biome": "meadow",
+   "km": 0,
+   "supplies": {
+    "water": 8,
+    "coal": 3
+   },
+   "refill_seconds": 20,
+   "contract": {
+    "id": "c1",
+    "title": "Seed for the mill",
+    "wants": {
+     "wheat": 6
+    },
+    "coins": 30,
+    "opens": "mill",
+    "livery": "mint"
+   }
+  },
+  {
+   "id": "mill",
+   "name": "Mill Town",
+   "biome": "hills",
+   "km": 1,
+   "supplies": {
+    "water": 6,
+    "coal": 3
+   },
+   "refill_seconds": 20,
+   "contract": {
+    "id": "c2",
+    "title": "Bread for the millers",
+    "wants": {
+     "bread": 6
+    },
+    "coins": 45,
+    "opens": "pier",
+    "livery": "brass"
+   }
+  },
+  {
+   "id": "pier",
+   "name": "Seaside Pier",
+   "biome": "coast",
+   "km": 2,
+   "supplies": {
+    "water": 10,
+    "coal": 3
+   },
+   "refill_seconds": 20,
+   "contract": {
+    "id": "c3",
+    "title": "A picnic on the pier",
+    "wants": {
+     "bread": 10,
+     "wheat": 6
+    },
+    "coins": 80,
+    "opens": "",
+    "livery": "night"
+   }
+  }
+ ],
+ "liveries": [
+  {
+   "id": "linen",
+   "name": "Linen",
+   "body": "F6EAD7",
+   "trim": "3B5166"
+  },
+  {
+   "id": "mint",
+   "name": "Mint",
+   "body": "9AC9B1",
+   "trim": "3B5166"
+  },
+  {
+   "id": "brass",
+   "name": "Brass",
+   "body": "F0B86F",
+   "trim": "6B4A2B"
+  },
+  {
+   "id": "night",
+   "name": "Night Express",
+   "body": "3B5166",
+   "trim": "F0B86F"
+  }
+ ]
+}

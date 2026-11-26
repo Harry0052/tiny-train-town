@@ -1,0 +1,18 @@
+{
+ "_comment": "Carriage types. A producer takes its input from the train's hold and puts what it makes on its own tray, which holds 'tray' items; when the tray is full it stops (nothing is ever thrown away) until someone taps Collect. Homes take bread from the hold and pay fares. Cargo wagons only add hold space. The engine is always first and burns one coal per journey.",
+ "engine": {"id": "engine", "name": "Engine", "coal_cap": 5, "hold": 12},
+ "wagons": [
+  {"id": "farm", "name": "Farm Car", "cost": 20, "makes": "wheat", "needs": {"water": 1}, "seconds": 10, "tray": 6, "blurb": "Grows wheat from water."},
+  {"id": "bakery", "name": "Bakery Car", "cost": 30, "makes": "bread", "needs": {"wheat": 2}, "seconds": 14, "tray": 6, "blurb": "Bakes a loaf from two sheaves of wheat."},
+  {"id": "home", "name": "Home Car", "cost": 25, "residents": 4, "eats": "bread", "seconds": 30, "fare": 6, "blurb": "Four passengers live here. Each loaf they eat pays a fare."},
+  {"id": "cargo", "name": "Cargo Car", "cost": 15, "hold": 12, "blurb": "Room in the hold for twelve more things."}
+ ],
+ "start": ["farm", "bakery"],
+ "max_wagons": 8,
+ "items": [
+  {"id": "water", "name": "Water"},
+  {"id": "coal", "name": "Coal"},
+  {"id": "wheat", "name": "Wheat"},
+  {"id": "bread", "name": "Bread"}
+ ]
+}

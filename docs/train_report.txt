@@ -1,0 +1,25 @@
+Tiny Train Town balance report. Game time in minutes:seconds. The reference player (scripts/game/train_pilot.gd) checks every 2 seconds and does whatever it can afford. SHORT VISITS plays three minutes, then stays away three hours (all of which count), again and again.
+
+  0:54  contract 'Seed for the mill' done (+30 coins, opens mill)
+  0:54  coupled a home
+  0:54  coupled a farm
+  3:14  contract 'Bread for the millers' done (+45 coins, opens pier)
+  3:14  coupled a cargo
+  3:14  coupled a bakery
+  11:18  contract 'A picnic on the pier' done (+80 coins)
+  11:18  coupled a home
+  11:18  coupled a farm
+STRAIGHT THROUGH: finished in 11:18; 73 actions; 8 carriages; 2 journeys; 53 wheat and 19 bread made; coins left 40
+
+  0:54  contract 'Seed for the mill' done (+30 coins, opens mill)
+  0:54  coupled a home
+  0:54  coupled a farm
+  182:58  contract 'Bread for the millers' done (+45 coins, opens pier)
+  182:58  coupled a cargo
+  182:58  coupled a bakery
+  367:00  contract 'A picnic on the pier' done (+80 coins)
+  367:00  coupled a home
+  367:00  coupled a farm
+SHORT VISITS: finished in 367:00 over 3 visits; 62 actions; 8 carriages; 2 journeys; 56 wheat and 20 bread made; coins left 40
+
+RESULT: the reference player finished in every style
