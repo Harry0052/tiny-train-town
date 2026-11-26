@@ -1,0 +1,59 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+=== Tiny Train Town tests (Godot 4.7.2-stable (official)) ===
+PASS  test_compile.gd::test_every_script_compiles  (52 checks, 532 ms)
+PASS  test_flow.gd::test_full_screen_flow_and_state_machine  (41 checks, 174 ms)
+PASS  test_kit.gd::test_music_and_sound_volumes_are_independent_and_can_mute  (10 checks, 1 ms)
+PASS  test_kit.gd::test_reduce_motion_switch_disables_slow_motion  (4 checks, 0 ms)
+PASS  test_kit.gd::test_vibration_switch  (2 checks, 0 ms)
+PASS  test_kit.gd::test_larger_text_scales_fonts  (2 checks, 0 ms)
+PASS  test_kit.gd::test_reset_progress_clears_progress_but_keeps_settings  (13 checks, 4 ms)
+PASS  test_kit.gd::test_flush_saves_every_change_even_without_commit  (7 checks, 4 ms)
+PASS  test_kit.gd::test_game_needs_no_network  (413 checks, 12 ms)
+PASS  test_save_store.gd::test_first_launch_uses_defaults_without_a_file  (4 checks, 0 ms)
+PASS  test_save_store.gd::test_round_trip_preserves_types_and_values  (11 checks, 1 ms)
+PASS  test_save_store.gd::test_write_is_atomic_and_keeps_a_backup  (7 checks, 1 ms)
+PASS  test_save_store.gd::test_corrupt_main_file_recovers_from_backup  (2 checks, 2 ms)
+PASS  test_save_store.gd::test_unreadable_save_resets_to_defaults_without_crashing  (18 checks, 6 ms)
+PASS  test_save_store.gd::test_invalid_fields_are_repaired_field_by_field  (10 checks, 1 ms)
+PASS  test_save_store.gd::test_partially_valid_save_keeps_the_good_fields  (4 checks, 0 ms)
+WARNING: Exponent too high
+     at: built_in_strtod (core/string/ustring.cpp:2553)
+     GDScript backtrace (most recent call first):
+         [0] _read_dict (res://kit/save_store.gd:129)
+         [1] load_data (res://kit/save_store.gd:40)
+         [2] test_non_finite_numbers_are_rejected (res://tests/test_save_store.gd:130)
+         [3] run (res://kit/testing/runner.gd:52)
+WARNING: Exponent too high
+     at: built_in_strtod (core/string/ustring.cpp:2553)
+     GDScript backtrace (most recent call first):
+         [0] _read_dict (res://kit/save_store.gd:129)
+         [1] load_data (res://kit/save_store.gd:40)
+         [2] test_non_finite_numbers_are_rejected (res://tests/test_save_store.gd:130)
+         [3] run (res://kit/testing/runner.gd:52)
+PASS  test_save_store.gd::test_non_finite_numbers_are_rejected  (2 checks, 0 ms)
+PASS  test_save_store.gd::test_migration_hook_runs_for_older_versions  (5 checks, 1 ms)
+PASS  test_save_store.gd::test_sanitize_hook_applies_domain_rules  (2 checks, 1 ms)
+PASS  test_save_store.gd::test_reset_can_keep_selected_keys  (2 checks, 0 ms)
+PASS  test_save_store.gd::test_repeated_saves_and_loads_are_stable  (13 checks, 96 ms)
+PASS  test_train.gd::test_the_content_matches_the_blueprint  (6 checks, 1 ms)
+PASS  test_train.gd::test_a_new_train  (6 checks, 0 ms)
+PASS  test_train.gd::test_t01_production_requires_actual_input  (9 checks, 27 ms)
+PASS  test_train.gd::test_t02_disconnect_and_reorder_keep_wagon_ids  (13 checks, 6 ms)
+PASS  test_train.gd::test_t03_capacity_caps_never_lose_items  (12 checks, 83 ms)
+PASS  test_train.gd::test_goods_are_conserved_under_random_play  (2 checks, 1337 ms)
+PASS  test_train.gd::test_t04_offline_production_is_capped  (4 checks, 0 ms)
+PASS  test_train.gd::test_t05_station_delivery_is_idempotent  (13 checks, 1 ms)
+PASS  test_train.gd::test_journeys_need_coal_and_arrive_even_while_closed  (11 checks, 0 ms)
+PASS  test_train.gd::test_building_costs_coins_once  (4 checks, 1 ms)
+PASS  test_train.gd::test_homes_pay_fares_for_bread  (3 checks, 4 ms)
+PASS  test_train.gd::test_liveries_are_a_choice_once_earned  (3 checks, 0 ms)
+PASS  test_train.gd::test_the_reference_player_finishes_the_game  (3 checks, 34 ms)
+PASS  test_train.gd::test_the_same_time_gives_the_same_train_at_any_step  (5 checks, 967 ms)
+PASS  test_train.gd::test_repair_leaves_a_sound_train_alone  (2 checks, 18 ms)
+PASS  test_train.gd::test_broken_save_data_is_repaired  (13 checks, 0 ms)
+
+RESULT: 37 passed, 0 failed, 733 checks, 3.32 s
+STATUS: PASS
+
